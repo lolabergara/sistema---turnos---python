@@ -1,0 +1,15 @@
+# Sistema de Gestión de Turnos (Python)
+
+Aplicación desarrollada en Python para gestionar turnos y clientes, utilizada en un negocio real.
+
+## Funcionalidades
+- Registro de clientes
+- Gestión de turnos
+- Validación de datos para evitar errores
+- Organización de agenda
+
+## Tecnologías
+- Python
+
+## Descripción
+Este proyecto fue desarrollado para optimizar la organización de turnos en un emprendimiento real, mejorando la eficiencia y reduciendo errores en reservas.
